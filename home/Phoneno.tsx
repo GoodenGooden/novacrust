@@ -16,9 +16,9 @@ interface PhoneNumberInputProps {
 }
 
 const defaultCountries: Country[] = [
-    { code: "+1", flag: "/public/us.jpg", label: "US" },
-    { code: "+44", flag: "/public/Gb.png", label: "GB" },
-    { code: "+234", flag: "/public/nig.png", label: "NG" },
+    { code: "+1", flag: "/us.jpg", label: "US" },
+    { code: "+44", flag: "/gb.png", label: "GB" },
+    { code: "+234", flag: "/nig.png", label: "NG" },
 ];
 
 const Phoneno: React.FC<PhoneNumberInputProps> = ({
